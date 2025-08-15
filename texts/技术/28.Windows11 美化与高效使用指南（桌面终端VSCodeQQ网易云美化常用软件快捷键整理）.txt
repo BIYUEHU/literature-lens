@@ -1,0 +1,69 @@
+前言
+美化不包括：文件资源管理器等任何大幅度改变系统样貌的元素，因为一般不太稳定其次过于花里胡哨。本篇追求在美化的同时又不过于花里胡哨，因此像 VSCode 改 Logo 之类的也不作讨论。
+
+桌面
+
+
+（个人习惯）整理桌面，不将各种快捷方式分类放入若干个桌面上的文件夹内，桌面应有较少的文件与内容（不过大部分时候打开某一软件都是在搜索框里直接搜索打开）
+桌面右键 -> 任务栏 -> 任务栏行为 -> 自动隐藏任务栏 & 任务栏对齐方式 -> 靠左
+动态壁纸：Steam 购买并下载 Wallpaper Pager
+
+
+透明任务栏：Microsoft Store 下载软件 TranslucentTB
+终端
+
+
+更改默认终端：透明任务栏：Microsoft Store 下载软件 Windows Terminal
+打开 JSON 设置文件并写入配置：
+{
+  /* ... */
+  "profiles": {
+    "defaults": {
+      "font": {
+        "face": "Fira Code",
+        "size": 12
+      },
+      "opacity": 20,
+      //   "padding": "8, 8, 8, 16",
+      //   "snapOnInput": true,
+      "useAcrylic": true,
+      "backgroundImage": "F:/图片/ACG/恋彼女/sena/FVDEKJkakAA9t1F.jpeg",
+      "backgroundImageOpacity": 0.4
+    },
+  /* ... */
+}
+安装 oh-my-posh
+输入 code $profile：
+cls
+oh-my-posh init pwsh --config $env:POSH_THEMES_PATH\neko.omp.json | Invoke-Expression
+此处 neko.omp.json 为使用的主题，具体效果可查看官网。
+
+VSCode
+
+
+（Delete thing of ugly）禁用扩展 Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code
+使用默认语言或安装扩展 Japanese Language Pack for Visual Studio Code
+窗口透明与毛玻璃：安装扩展 Vibrancy Continued
+使用连体字体：Fira Code
+QQ
+
+
+安装 LiteLoaderQQNT 及其插件 MSpring Theme。
+
+
+
+网易云
+
+
+安装 BetterNCM，插件/主题 装的有点多自己看：
+
+
+
+开机启动 Logo 更改
+该内容可自选，因不同厂商的主板而异，主要是需要进入 Bios 内修改图片，此处不作具体讨论。
+
+常用软件整理
+TODO.
+
+常用快捷键整理
+TODO.
